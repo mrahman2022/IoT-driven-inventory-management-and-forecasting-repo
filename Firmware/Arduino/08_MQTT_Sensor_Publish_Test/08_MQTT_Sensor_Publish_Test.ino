@@ -5,8 +5,8 @@
 
 // ---------------- Wi-Fi credentials ----------------
 
-const char* WIFI_SSID = "Mahfuz";
-const char* WIFI_PASSWORD = "M@hfuz084";
+const char* WIFI_SSID = "your wifi";
+const char* WIFI_PASSWORD = "wifi password";
 
 // ---------------- MQTT configuration ---------------
 
