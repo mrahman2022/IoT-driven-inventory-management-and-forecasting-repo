@@ -3,8 +3,8 @@
 #include "HX711.h"
 
 // ---------- Wi-Fi ----------
-const char* WIFI_SSID = "Mahfuz";
-const char* WIFI_PASSWORD = "M@hfuz084";
+const char* WIFI_SSID = "your wifi";
+const char* WIFI_PASSWORD = "wifi password";
 
 // ---------- MQTT ----------
 const char* MQTT_BROKER = "broker.hivemq.com";
