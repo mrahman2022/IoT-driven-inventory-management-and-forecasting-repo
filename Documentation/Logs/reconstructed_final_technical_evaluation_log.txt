@@ -1,0 +1,135 @@
+RECONSTRUCTED TECHNICAL EVALUATION LOG
+=====================================
+
+IMPORTANT:
+This file was reconstructed from the execution results and validation outputs
+documented in the final thesis report and screenshots. It is NOT the original
+raw terminal log captured during program execution.
+
+Project:
+IoT-Driven Inventory Management and Demand Forecasting Using Machine Learning
+
+Author:
+Md Mahfuzur Rahaman
+
+Reconstructed from documented outputs of:
+31_Final_Technical_Evaluation.py
+29B_Q4_Recursive_Forecast.py
+29C_Q4_Forecast_Evaluation.py
+30_Inventory_Policy_Simulation.py
+30B_Inventory_Policy_Analysis.py
+
+
+============================================================
+FINAL TECHNICAL EVALUATION
+============================================================
+
+1. FINAL EXPERIMENT ARTIFACTS
+------------------------------------------------------------
+[PASS] Finland demand dataset found.
+[PASS] Finland ML features found.
+[PASS] CV model summary found.
+[PASS] 2026 holdout results found.
+[PASS] Q4 recursive forecast found.
+[PASS] Q4 forecast evaluation found.
+[PASS] Inventory policy simulation found.
+[PASS] Inventory policy analysis found.
+
+
+2. MARKET-INFORMED SIMULATION DATA
+------------------------------------------------------------
+[PASS] Finland-oriented dataset contains 1,369 daily observations.
+[PASS] All Finland demand observations are correctly labelled as semi-synthetic.
+
+
+3. FEATURE ENGINEERING
+------------------------------------------------------------
+[PASS] All major advanced ML features are present.
+[PASS] 1,341 observations contain complete major historical features.
+
+
+4. FORECASTING MODEL EVALUATION
+------------------------------------------------------------
+
+Cross-validation ranking:
+
+Model                 MAE_mean   RMSE_mean   R2_mean   WAPE_mean_pct
+--------------------------------------------------------------------
+Random_Forest           1.735      2.274      0.421       12.125
+Gradient_Boosting       2.071      2.738      0.129       14.491
+Naive_Lag7              2.379      3.254     -0.196       16.690
+Naive_Lag1              2.413      3.190     -0.183       16.957
+Linear_Regression       3.336      4.084     -1.418       23.080
+
+[PASS] Random Forest confirmed as the selected model by cross-validation MAE.
+
+
+2026 holdout results:
+
+Model                 MAE      RMSE      R2      WAPE_pct
+--------------------------------------------------------
+Gradient_Boosting    1.316     1.669    0.457      9.590
+Random_Forest        1.342     1.691    0.442      9.783
+Naive_Lag7           2.168     3.009   -0.767     15.808
+Naive_Lag1           2.289     3.041   -0.804     16.689
+Linear_Regression   13.718    13.904  -36.714    100.000
+
+[PASS] Selected model has an independent 2026 holdout result.
+
+
+5. Q4 RECURSIVE FORECAST
+------------------------------------------------------------
+[PASS] Complete 92-day Q4 recursive forecast found.
+[PASS] Q4 forecast contains no missing predictions.
+[PASS] Q4 recursive forecast evaluation available.
+
+Q4 recursive forecast performance:
+
+MAE             : 1.630
+RMSE            : 2.075
+R2              : 0.601
+WAPE            : 9.38%
+Mean bias       : -0.935
+Actual total    : 1599
+Forecast total  : 1513
+
+
+6. INVENTORY POLICY EVALUATION
+------------------------------------------------------------
+[PASS] All nine inventory policies are available.
+
+Policies with 100% service: 6
+
+[PASS] At least one tested inventory policy achieved 100% fill rate.
+[PASS] Balanced inventory-policy analysis available.
+
+Balanced prototype policy:
+
+Lead time       : 3 days
+Safety stock    : 2 days
+Fill rate       : 100.00%
+Average on-hand : 51.65
+Order count     : 23
+Balanced score  : 0.295
+
+
+============================================================
+FINAL EVALUATION SUMMARY
+============================================================
+
+PASS      : 20
+WARNINGS  : 0
+FAILURES  : 0
+
+FINAL TECHNICAL EXPERIMENTATION COMPLETE.
+No detected failures remain in the final evaluation checks.
+
+
+REPRODUCIBILITY NOTE
+------------------------------------------------------------
+The original raw terminal log is no longer available. This reconstructed file
+was produced from the results preserved in the thesis report, figures, tables,
+and validation screenshots.
+
+It should therefore be described as a reconstructed validation log, not as the
+original raw machine log.
