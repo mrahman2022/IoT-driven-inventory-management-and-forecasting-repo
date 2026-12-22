@@ -1,4 +1,4 @@
-# IoT-Driven Inventory Management and Demand Forecasting Using Machine Learning
+# IoT-Driven Inventory Management and Demand Forecasting Optimization Using Machine Learning
 
 Bachelor's thesis project developed at Savonia University of Applied Sciences.
 
@@ -367,4 +367,4 @@ Savonia University of Applied Sciences
 
 ## Thesis
 
-**IoT-Driven Inventory Management and Demand Forecasting Using Machine Learning**
+**IoT-Driven Inventory Management and Demand Forecasting Optimization Using Machine Learning**
